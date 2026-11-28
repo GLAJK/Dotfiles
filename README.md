@@ -3,7 +3,7 @@
 [![lint](https://github.com/GLAJK/dotfiles/actions/workflows/lint.yml/badge.svg)](https://github.com/GLAJK/dotfiles/actions/workflows/lint.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-My shell, terminal and system configuration for Debian, Fedora, WSL, Termux and Windows. Designed to pair with the [Debian](https://github.com/GLAJK/Debian) and [Fedora](https://github.com/GLAJK/Fedora) setup repositories, but every file works on its own.
+My shell, terminal and system configuration for Debian, Fedora, WSL, Termux and Windows. Designed to pair with the [debian](https://github.com/GLAJK/debian) and [fedora](https://github.com/GLAJK/fedora) setup repositories, but every file works on its own.
 
 ## What is included
 
