@@ -28,8 +28,8 @@ The Debian and Fedora repositories install all of these.
 ## Install on Linux, WSL or Termux
 
 ```bash
-git clone https://github.com/GLAJK/Dotfiles.git
-cd Dotfiles
+git clone https://github.com/GLAJK/dotfiles.git
+cd dotfiles
 ./install.sh user --dry-run   # preview
 ./install.sh user             # link the files into $HOME
 ```
