@@ -1,6 +1,6 @@
-# Dotfiles
+# dotfiles
 
-[![lint](https://github.com/GLAJK/Dotfiles/actions/workflows/lint.yml/badge.svg)](https://github.com/GLAJK/Dotfiles/actions/workflows/lint.yml)
+[![lint](https://github.com/GLAJK/dotfiles/actions/workflows/lint.yml/badge.svg)](https://github.com/GLAJK/dotfiles/actions/workflows/lint.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 My shell, terminal and system configuration for Debian, Fedora, WSL, Termux and Windows. Designed to pair with the [Debian](https://github.com/GLAJK/Debian) and [Fedora](https://github.com/GLAJK/Fedora) setup repositories, but every file works on its own.
