@@ -50,7 +50,7 @@ sudo ./install.sh system
 This changes only the keys listed in `system/<distro>/`, and asks before touching GRUB:
 
 - **GRUB** - `GRUB_TIMEOUT=1` with `GRUB_TIMEOUT_STYLE=hidden`: the menu is skipped, but holding Shift or pressing Esc during boot still opens it. Your `GRUB_CMDLINE_LINUX` (including any disk-encryption arguments) is left alone. The script then regenerates the GRUB configuration (`update-grub` on Debian, `grub2-mkconfig` on Fedora).
-- **zram** - compressed swap using zstd at 50% of RAM. On Debian it edits `/etc/default/zramswap`; on Fedora it installs `/etc/systemd/zram-generator.conf`. The service is restarted, so no reboot is needed.
+- **zram** - compressed swap using zstd at 50% of RAM. On Debian it edits `/etc/default/zramswap`; on Fedora it installs `/etc/systemd/zram-generator.conf`. On Debian the service is restarted right away; on Fedora a default zram device is already running, so the new settings apply after a reboot.
 
 A timestamped backup of every file is made first. For instant boot with no menu access, set `GRUB_TIMEOUT=0` in `system/<distro>/grub.conf`.
 

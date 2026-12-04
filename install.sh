@@ -204,7 +204,15 @@ system_zram_fedora() {
   fi
   run install -m 644 -- "$src" "$target"
   run systemctl daemon-reload
-  run systemctl restart systemd-zram-setup@zram0.service
+  # A zram device that is already in use cannot be reconfigured: the kernel
+  # rejects a new compression algorithm with "Device or resource busy".
+  # Fedora starts zram0 by default, so in that case the new settings apply at
+  # the next boot instead of being forced onto the live device.
+  if [[ $(swapon --show=NAME --noheadings 2>/dev/null) == */dev/zram* ]]; then
+    log "zram is already active; the new settings take effect after a reboot."
+  else
+    run systemctl start /dev/zram0
+  fi
   if ! ((DRY_RUN)); then ok "zram configured (${target})"; fi
 }
 
